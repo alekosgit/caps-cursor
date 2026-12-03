@@ -6,7 +6,7 @@ Otherwise it's the normal text cursor.
 
 ![Cursor preview](assets/preview_cursor_64_x2.png) <img src="assets/preview_icon_on.png" width="64" alt="Tray icon">
 
-**Get it:** clone this repo on Windows and run `.\build.ps1`. It creates `dist\CapsCursor.exe`.
+**Get it:** download `CapsCursor.exe` from the [latest release](https://github.com/alekosgit/caps-cursor/releases/latest) and run it. Or clone this repo on Windows and run `.\build.ps1`, which creates `dist\CapsCursor.exe`.
 
 ## Files
 
